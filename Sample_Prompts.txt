@@ -1,0 +1,33 @@
+# 📌 Sample Prompts for Testing the Workflow
+
+Below are some example prompts you can use to test the Gemini / OpenRouter Image Workflow.  
+You may also create your own prompts — single-line, multi-line, or with special characters.  
+
+---
+
+### 1. Futuristic Cityscape
+"A futuristic city at sunset, with flying cars and neon lights reflecting on glass skyscrapers. Highly detailed, cinematic perspective, vibrant colors, 8K ultra-realistic, digital art style."
+
+---
+
+### 2. Fantasy Landscape
+"A mystical forest with glowing mushrooms, a crystal-clear river, and a giant ancient tree at the center. Fantasy art style, vibrant colors, highly detailed, cinematic lighting."
+
+---
+
+### 3. Cyberpunk Character
+"A cyberpunk woman with neon tattoos, standing in a rainy alley, holding a holographic umbrella. Ultra-detailed, cinematic, inspired by Blade Runner."
+
+---
+
+### 4. Cute Animal Artwork
+"A baby panda wearing a wizard hat, holding a magic wand, surrounded by sparkling stars. Cartoon style, soft colors, highly adorable."
+
+---
+
+### 5. Historical Painting Style
+"A knight in shining armor riding a horse across a battlefield, painted in the style of a 16th-century oil painting."
+
+---
+
+✅ These prompts are designed to test different artistic styles (sci-fi, fantasy, cyberpunk, cartoon, classical).  
